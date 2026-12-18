@@ -8,5 +8,5 @@
 
 ## Connect with me
 
-- [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+- [LinkedIn](https://www.linkedin.com/in/dylanwaichunlaw/)
 - [GitHub](https://github.com/dylannlaw)
